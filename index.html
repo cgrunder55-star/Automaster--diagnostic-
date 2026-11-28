@@ -2,147 +2,79 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071510">
-<meta name="description" content="UNIVEXA Technologies Group - automotive electronics, ECU repair, diagnostics and technical solutions.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b09">
+<meta name="description" content="UNIVEXA Technologies Group - automotive electronics, diagnostics and earthmoving equipment technical support.">
 <title>UNIVEXA Technologies Group</title>
 <style>
-:root{--green:#16c784;--dark:#071510;--panel:#10251c;--white:#f5fff9;--muted:#a9beb3}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--dark);color:var(--white);line-height:1.6}
-a{text-decoration:none;color:inherit}
-header{position:sticky;top:0;z-index:100;background:rgba(7,21,16,.97);border-bottom:1px solid rgba(22,199,132,.2)}
-nav{max-width:1150px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:var(--green)}
-.logo span{display:block;font-size:10px;letter-spacing:3px;color:white}
-.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
-.navlinks a:hover{color:var(--green)}
-.hero{min-height:570px;padding:95px 22px;display:flex;align-items:center;background:radial-gradient(ellipse at 85% 40%,#12583a 0%,transparent 42%),linear-gradient(120deg,#071510,#0c2419)}
-.hero-content{max-width:1100px;width:100%;margin:auto}
-.eyebrow{color:var(--green);font-weight:bold;letter-spacing:3px;font-size:13px}
-h1{font-size:clamp(38px,7vw,72px);line-height:1.08;margin:20px 0;max-width:850px}
-h1 span{color:var(--green)}
-.hero p{color:var(--muted);font-size:18px;max-width:650px;margin-bottom:28px}
-.btn{display:inline-block;padding:13px 23px;border-radius:5px;font-weight:bold;margin:5px 8px 5px 0;transition:.2s}
-.btn-primary{background:var(--green);color:#04140c}
-.btn-primary:hover{background:#40e6a2}
-.btn-outline{border:1px solid var(--green);color:var(--green)}
-.btn-outline:hover{background:var(--green);color:#04140c}
-section{padding:80px 22px}
-.container{max-width:1100px;margin:auto}
-.section-title{font-size:36px;margin-bottom:14px}
-.section-title span{color:var(--green)}
-.intro{color:var(--muted);max-width:750px;margin-bottom:35px}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:20px}
-.service-card{background:var(--panel);padding:27px;border:1px solid rgba(22,199,132,.16);border-radius:9px;transition:.25s}
-.service-card:hover{transform:translateY(-5px);border-color:var(--green)}
-.service-icon{font-size:32px;margin-bottom:13px}
-.service-card h3{color:var(--green);margin-bottom:10px}
-.service-card p{color:var(--muted);font-size:14px}
-.about{background:#0c2017}
-.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px;align-items:center}
-.about-panel{background:linear-gradient(145deg,#123b29,#0a1912);border:1px solid rgba(22,199,132,.3);padding:34px;border-radius:12px}
-.about-panel h3{color:var(--green);font-size:23px;margin-bottom:12px}
-.about-panel p,.about-copy p{color:var(--muted);margin-bottom:14px}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.feature{padding:22px;border-left:3px solid var(--green);background:var(--panel)}
-.feature h3{margin-bottom:8px;color:var(--green)}
-.feature p{color:var(--muted);font-size:14px}
-.contact{background:linear-gradient(140deg,#0c2419,#071510)}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-.contact-card{background:var(--panel);padding:27px;border-radius:9px;border:1px solid rgba(22,199,132,.2)}
-.contact-card h3{color:var(--green);margin-bottom:10px}
-.contact-card p{color:var(--muted);margin-bottom:13px;overflow-wrap:anywhere}
-footer{padding:28px 20px;text-align:center;background:#040e09;color:var(--muted);font-size:13px}
-footer strong{color:var(--green)}
-@media(max-width:600px){nav{justify-content:center}.navlinks{justify-content:center;gap:13px}.hero{min-height:510px;padding:70px 20px}section{padding:62px 20px}.section-title{font-size:29px}}
+:root{--g:#20df91;--bg:#070b09;--panel:#101a15;--muted:#aab8b0}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--bg);color:#f5faf7;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#070b09f2;border-bottom:1px solid #20df9133}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:40px;height:40px;border:2px solid var(--g);transform:rotate(45deg);display:grid;place-items:center;color:var(--g);font-size:22px;font-weight:900}.mark b{transform:rotate(-45deg)}
+.brandname{font-size:23px;letter-spacing:3px;font-weight:900}.brandname small{display:block;font-size:9px;color:var(--g);letter-spacing:3px}
+nav{display:flex;gap:20px;font-size:13px}nav a:hover{color:var(--g)}
+.hero{min-height:640px;display:flex;align-items:center;background:linear-gradient(90deg,#040906f5 0%,#040906d9 48%,#04090655 100%),url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1900&q=85') center/cover}
+.hero-inner{max-width:760px;padding:90px 0}.kicker,.overline{color:var(--g);font-size:11px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,82px);line-height:1.02;letter-spacing:-2px;margin:20px 0}h1 span,h2 em{color:var(--g);font-style:normal}
+.hero p{font-size:17px;color:#c2cec7;max-width:630px;margin-bottom:28px}
+.btn{display:inline-block;padding:13px 21px;margin:5px 8px 5px 0;border-radius:3px;font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}
+.green{background:var(--g);color:#041109}.outline{border:1px solid #dce7e1;color:white}
+.hero-foot{display:flex;gap:25px;flex-wrap:wrap;border-top:1px solid #ffffff33;margin-top:55px;padding-top:17px;color:#b8c5bd;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+section{padding:82px 0}.head{max-width:720px;margin-bottom:35px}h2{font-size:clamp(30px,4vw,48px);line-height:1.1;margin:12px 0 15px}.head p,.muted{color:var(--muted)}
+.services,.why{background:#0b120e}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid #ffffff14;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#20df9180}
+.card img{width:100%;height:185px;object-fit:cover;filter:saturate(.8)}.cardbody{padding:22px}.num{color:var(--g);font-size:11px;letter-spacing:2px;font-weight:bold}.card h3{margin:8px 0}.card p{color:var(--muted);font-size:14px}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.aboutimg{min-height:400px;background:url('https://images.unsplash.com/photo-1581092918056-0c4c3bbb4c1b?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid #20df9166}
+.aboutcopy p{color:var(--muted);margin:0 0 15px}.promise{padding:18px;margin-top:25px;background:#101a15;border-left:3px solid var(--g);font-weight:bold;letter-spacing:1px}
+.earth{background:linear-gradient(90deg,#050a07f5,#050a0790),url('https://images.unsplash.com/photo-1579412690850-bd41cd0af397?auto=format&fit=crop&w=1800&q=85') center/cover}.earthinner{max-width:700px}.earth p{color:#c1cdc5;margin-bottom:24px}
+.whygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.whycard{padding:22px;background:#111c16;border-top:2px solid var(--g)}.whycard b{display:block;color:var(--g);font-size:13px;margin-bottom:8px}.whycard p{color:var(--muted);font-size:13px}
+.contact{background:radial-gradient(ellipse at 85% 40%,#10754938,transparent 45%),#080e0a}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contactbox{padding:27px;background:var(--panel);border:1px solid #20df9140}.contactbox h3{color:var(--g);margin-bottom:10px}.contactbox p{color:var(--muted);margin-bottom:15px}.number{font-size:23px;font-weight:bold;letter-spacing:1px}
+footer{padding:25px 0;border-top:1px solid #20df9133;color:#87968d;font-size:12px}.footrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer strong{color:var(--g)}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.whygrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.nav{justify-content:center;padding:14px 0}.brand{margin:auto}nav{width:100%;justify-content:center;gap:13px;flex-wrap:wrap;font-size:12px}.hero{min-height:600px;background-position:58% center}.hero-inner{padding:70px 0}.grid,.aboutgrid,.contactgrid{grid-template-columns:1fr}section{padding:62px 0}.aboutimg{min-height:290px}.whygrid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
-<header>
-<nav>
-<a href="#home" class="logo">UNIVEXA<span>TECHNOLOGIES GROUP</span></a>
-<div class="navlinks">
-<a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#why-us">Why Us</a><a href="#contact">Contact</a>
-</div>
-</nav>
-</header>
-
+<header><div class="wrap nav">
+<a class="brand" href="#home"><div class="mark"><b>X</b></div><div class="brandname">UNIVEXA<small>TECHNOLOGIES GROUP</small></div></a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#earthmoving">Earthmoving</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
-<section class="hero" id="home">
-<div class="hero-content">
-<div class="eyebrow">INNOVATION • TECHNOLOGY • ENGINEERING</div>
-<h1>Technology that moves <span>business forward.</span></h1>
-<p>UNIVEXA Technologies Group delivers practical technical solutions, with a focus on automotive electronics, vehicle diagnostics and ECU repair.</p>
-<a class="btn btn-primary" href="#services">Explore our services</a>
-<a class="btn btn-outline" href="https://wa.me/27613842455" target="_blank" rel="noopener">Chat on WhatsApp</a>
-</div>
-</section>
-
-<section id="services">
-<div class="container">
-<h2 class="section-title">What <span>We Do</span></h2>
-<p class="intro">We focus on dependable technical services and solutions designed to help individuals, workshops and businesses solve real-world problems.</p>
-<div class="services-grid">
-<article class="service-card"><div class="service-icon">⚙️</div><h3>ECU & Module Repair</h3><p>Automotive electronic control unit and vehicle module fault diagnosis, testing and repair services.</p></article>
-<article class="service-card"><div class="service-icon">🚗</div><h3>Vehicle Diagnostics</h3><p>Electronic vehicle fault finding and diagnostic support to help identify problems accurately.</p></article>
-<article class="service-card"><div class="service-icon">🔌</div><h3>Auto Electrical</h3><p>Automotive electrical troubleshooting and assistance with wiring, circuits, sensors and electronic systems.</p></article>
-<article class="service-card"><div class="service-icon">🚜</div><h3>Earthmoving Equipment</h3><p>Technical support focused on electrical and electronic systems used in earthmoving machinery.</p></article>
-<article class="service-card"><div class="service-icon">🧰</div><h3>Technical Solutions</h3><p>Practical technical problem-solving and specialist support tailored to customer requirements.</p></article>
-<article class="service-card"><div class="service-icon">📚</div><h3>Training & Knowledge</h3><p>Sharing technical knowledge and developing practical skills in automotive electronics and diagnostics.</p></article>
-</div>
-</div>
-</section>
-
-<section class="about" id="about">
-<div class="container about-grid">
-<div class="about-copy">
-<h2 class="section-title">About <span>UNIVEXA</span></h2>
-<p>UNIVEXA Technologies Group is a technology-focused business built around innovation, technical skill and practical solutions.</p>
-<p>Our focus is on automotive electronics, ECU and module repair, diagnostics, auto electrical services and technical support for earthmoving equipment.</p>
-<p>We aim to build lasting customer relationships through honest communication, careful fault-finding and quality-focused work.</p>
-<a class="btn btn-primary" href="#contact">Contact our team</a>
-</div>
-<div class="about-panel">
-<h3>Our approach</h3>
-<p><strong>Understand.</strong> We listen to the problem and gather the right information.</p>
-<p><strong>Diagnose.</strong> We focus on accurate testing rather than guesswork.</p>
-<p><strong>Deliver.</strong> We work toward practical, reliable solutions and clear communication.</p>
-</div>
-</div>
-</section>
-
-<section id="why-us">
-<div class="container">
-<h2 class="section-title">Why Choose <span>UNIVEXA?</span></h2>
-<p class="intro">A customer-focused approach backed by technical thinking and a commitment to doing the job properly.</p>
-<div class="features">
-<div class="feature"><h3>Technical focus</h3><p>Specialist interest in automotive electronics, diagnostics and control systems.</p></div>
-<div class="feature"><h3>Practical solutions</h3><p>We concentrate on identifying the cause of a problem and finding a sensible way forward.</p></div>
-<div class="feature"><h3>Clear communication</h3><p>We explain findings and discuss the next steps with customers.</p></div>
-<div class="feature"><h3>Commitment to quality</h3><p>Careful work, responsible recommendations and a focus on reliable results.</p></div>
-</div>
-</div>
-</section>
-
-<section class="contact" id="contact">
-<div class="container">
-<h2 class="section-title">Get in <span>Touch</span></h2>
-<p class="intro">Have a question or need technical assistance? Contact UNIVEXA Technologies Group and tell us how we can help.</p>
-<div class="contact-grid">
-<div class="contact-card"><h3>WhatsApp</h3><p>Speak to us directly on our business WhatsApp number.</p><a class="btn btn-primary" href="https://wa.me/27613842455" target="_blank" rel="noopener">Message us</a><p>061 384 2455</p></div>
-<div class="contact-card"><h3>Business enquiries</h3><p>For service enquiries, include your vehicle or equipment details and a short description of the issue when contacting us.</p><a class="btn btn-outline" href="https://wa.me/27613842455?text=Hello%20UNIVEXA%2C%20I%20would%20like%20to%20make%20a%20business%20enquiry." target="_blank" rel="noopener">Make an enquiry</a></div>
-</div>
-</div>
-</section>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="kicker">One vision. Infinite possibilities.</div>
+<h1>ENGINEERING<br>THE <span>FUTURE.</span></h1>
+<p>Smart technical solutions for a world that never stops moving. From automotive electronics and advanced diagnostics to earthmoving equipment support — UNIVEXA is built around innovation, precision and progress.</p>
+<a class="btn green" href="#services">Explore our services</a><a class="btn outline" href="https://wa.me/27613842455" target="_blank" rel="noopener">Contact UNIVEXA</a>
+<div class="hero-foot"><span>Automotive electronics</span><span>ECU diagnostics</span><span>Earthmoving technology</span></div>
+</div></div></section>
+<section class="services" id="services"><div class="wrap">
+<div class="head"><div class="overline">What we do</div><h2>TECHNOLOGY. <em>WITHOUT LIMITS.</em></h2><p>Focused technical services for vehicles, machinery and the people who keep them working.</p></div>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=850&q=80" alt="Automotive engine"><div class="cardbody"><span class="num">01 / AUTOMOTIVE</span><h3>ECU & Module Solutions</h3><p>Electronic control unit and vehicle module diagnostics, fault-finding and repair support.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=850&q=80" alt="Vehicle workshop"><div class="cardbody"><span class="num">02 / DIAGNOSTICS</span><h3>Vehicle Diagnostics</h3><p>Systematic electronic fault diagnosis to help identify issues across vehicle systems.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=850&q=80" alt="Electrical technician"><div class="cardbody"><span class="num">03 / ELECTRICAL</span><h3>Auto Electrical</h3><p>Troubleshooting covering wiring, circuits, sensors and electronic components.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1579412690850-bd41cd0af397?auto=format&fit=crop&w=850&q=80" alt="Heavy machinery"><div class="cardbody"><span class="num">04 / HEAVY EQUIPMENT</span><h3>Earthmoving Equipment</h3><p>Technical support for electrical and electronic systems in earthmoving machinery.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=850&q=80" alt="Engineering workshop"><div class="cardbody"><span class="num">05 / ENGINEERING</span><h3>Technical Solutions</h3><p>Practical technical problem-solving and tailored support for customer requirements.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=850&q=80" alt="Digital technology"><div class="cardbody"><span class="num">06 / KNOWLEDGE</span><h3>Training & Development</h3><p>Building practical skills and sharing knowledge in automotive electronics and diagnostics.</p></div></article>
+</div></div></section>
+<section id="about"><div class="wrap aboutgrid"><div class="aboutimg" role="img" aria-label="Technical workshop"></div><div class="aboutcopy">
+<div class="overline">Who we are</div><h2>BUILT ON <em>INNOVATION.</em></h2>
+<p>UNIVEXA Technologies Group is a technology-focused business driven by practical engineering, technical skill and forward thinking.</p>
+<p>Our interests span automotive electronics, ECU and module repair, vehicle diagnostics, auto electrical services and earthmoving equipment technology.</p>
+<p>We believe good solutions start with understanding the problem, testing carefully and communicating clearly.</p>
+<div class="promise">ONE VISION. INFINITE POSSIBILITIES.</div>
+</div></div></section>
+<section class="earth" id="earthmoving"><div class="wrap earthinner"><div class="overline">Powering heavy industry</div><h2>BUILT FOR THE <em>BIG JOBS.</em></h2><p>Earthmoving machinery works in demanding environments. UNIVEXA's service focus includes technical support for the electrical and electronic systems that help keep heavy equipment operating.</p><a class="btn green" href="https://wa.me/27613842455?text=Hello%20UNIVEXA%2C%20I%20would%20like%20to%20enquire%20about%20earthmoving%20equipment%20support." target="_blank" rel="noopener">Enquire about earthmoving</a></div></section>
+<section class="why"><div class="wrap"><div class="head"><div class="overline">The UNIVEXA difference</div><h2>WHY WORK WITH <em>US?</em></h2><p>A customer-first approach with an emphasis on practical thinking and quality-focused work.</p></div>
+<div class="whygrid"><div class="whycard"><b>01 / TECHNICAL FOCUS</b><p>Specialist interest in automotive electronics, diagnostics and control systems.</p></div><div class="whycard"><b>02 / PRACTICAL THINKING</b><p>We focus on finding the cause of a fault, not simply guessing at the answer.</p></div><div class="whycard"><b>03 / CLEAR COMMUNICATION</b><p>We aim to explain findings and next steps in a straightforward way.</p></div><div class="whycard"><b>04 / QUALITY MINDED</b><p>Careful work, responsible recommendations and a commitment to improvement.</p></div></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contactgrid"><div><div class="overline">Start a conversation</div><h2>LET'S BUILD<br><em>WHAT'S NEXT.</em></h2><p class="muted">Have a technical question, service enquiry or business opportunity? Get in touch with UNIVEXA Technologies Group.</p></div>
+<div class="contactbox"><h3>UNIVEXA BUSINESS WHATSAPP</h3><p>Contact us directly. When enquiring about a vehicle or machine, include its make, model and a short description of the issue.</p><div class="number">061 384 2455</div><a class="btn green" style="margin-top:15px" href="https://wa.me/27613842455" target="_blank" rel="noopener">Message us on WhatsApp ↗</a></div>
+</div></section>
 </main>
-
-<footer>
-<p>© <span id="year"></span> <strong>UNIVEXA Technologies Group</strong>. All rights reserved.</p>
-</footer>
-<script>
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-</body>
-</html>
+<footer><div class="wrap footrow"><span>© <span id="year"></span> <strong>UNIVEXA TECHNOLOGIES GROUP</strong>. All rights reserved.</span><span>ONE VISION. INFINITE POSSIBILITIES.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
