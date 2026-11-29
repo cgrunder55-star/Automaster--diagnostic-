@@ -1,59 +1,302 @@
 <!DOCTYPE html>
-<html lang="en-ZA">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050807">
-<meta name="description" content="CGrün Technologies — automotive electronics, ECU and module repairs, diagnostics and earthmoving equipment solutions.">
-<title>CGrün Technologies | Automotive & Earthmoving Technology</title>
+<meta name="theme-color" content="#080a0b">
+<meta name="description" content="CGrün Technologies — automotive diagnostics, ECU and vehicle electronics, programming, and earthmoving machinery support.">
+<title>CGrün Technologies | Automotive & Heavy Equipment Solutions</title>
 <style>
-:root{--bg:#050807;--panel:#0c1210;--panel2:#101a16;--green:#a5ff19;--green2:#72d900;--silver:#dce5e1;--muted:#a4b0aa;--line:rgba(165,255,25,.22);--max:1180px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--bg);color:#f4f7f5;font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.topline{height:3px;background:linear-gradient(90deg,transparent,var(--green),#e5fff0,var(--green),transparent)}
-header{position:sticky;top:0;z-index:20;background:rgba(4,8,6,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;min-width:0}.brand img{width:178px;max-width:42vw;height:auto;display:block}.navlinks{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.navlinks a{color:#d4ddd8;transition:.2s}.navlinks a:hover{color:var(--green)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:4px;background:var(--green);color:#031007;font-weight:800;letter-spacing:.04em;border:1px solid var(--green);transition:.2s}.navcta:hover,.btn:hover{background:#b5ffca;transform:translateY(-2px)}.menu{display:none;background:transparent;border:1px solid var(--line);color:white;padding:9px 12px;border-radius:4px;font-size:22px}
-.hero{position:relative;min-height:680px;display:flex;align-items:center;overflow:hidden;background:#07100b}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,8,5,.97) 0%,rgba(3,8,5,.88) 43%,rgba(3,8,5,.35) 100%),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;transform:scale(1.02)}.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--green),transparent)}.hero-content{position:relative;z-index:1;max-width:760px;padding:90px 0}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.02;letter-spacing:-.045em;margin:18px 0 22px;text-transform:uppercase}.hero h1 span{color:var(--green);text-shadow:0 0 26px rgba(165,255,25,.28)}.hero p{font-size:clamp(16px,2vw,19px);color:#d2dbd5;max-width:610px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn.secondary{background:transparent;color:#f2f7f3;border-color:rgba(220,240,228,.5)}.btn.secondary:hover{background:rgba(255,255,255,.08);color:white}.hero-note{margin-top:32px;color:#9ca9a1;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
-section{padding:88px 0}.section-head{max-width:720px;margin-bottom:38px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.12;margin:10px 0 14px;text-transform:uppercase}.section-head p{color:var(--muted);margin:0}.green{color:var(--green)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-visual{min-height:390px;border:1px solid var(--line);border-radius:8px;overflow:hidden;position:relative;background:linear-gradient(135deg,rgba(5,15,9,.1),rgba(4,8,6,.65)),url('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=85') center/cover}.about-visual:after{content:'TECHNOLOGY • PRECISION • PERFORMANCE';position:absolute;bottom:18px;left:18px;background:rgba(3,8,5,.82);border-left:3px solid var(--green);padding:12px 15px;font-size:11px;letter-spacing:.12em;font-weight:800}.about-copy p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.tick{color:#dce6df;font-size:14px}.tick:before{content:'✓';color:var(--green);font-weight:900;margin-right:9px}
-.services{background:linear-gradient(180deg,#080e0b,#050807)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow:hidden;transition:.25s}.service-card:hover{transform:translateY(-5px);border-color:rgba(57,255,117,.65);box-shadow:0 15px 45px rgba(0,0,0,.28)}.service-card img{width:100%;height:205px;object-fit:cover;display:block;filter:saturate(.8)}.card-body{padding:23px}.card-index{font-size:11px;color:var(--green);font-weight:800;letter-spacing:.16em}.card-body h3{margin:8px 0;font-size:20px;text-transform:uppercase}.card-body p{margin:0;color:var(--muted);font-size:14px}.card-body a{display:inline-block;margin-top:17px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-.earth{position:relative;overflow:hidden;background:#090f0c}.earth-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.earth-photo{height:440px;border-radius:8px;border:1px solid var(--line);background:linear-gradient(0deg,rgba(0,0,0,.18),transparent),url('https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&fit=crop&w=1400&q=85') center/cover}.earth-copy p{color:var(--muted)}.earth-list{list-style:none;padding:0;margin:24px 0}.earth-list li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.08);color:#dce6df}.earth-list li:before{content:'▸';color:var(--green);margin-right:12px}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.why{padding:24px 19px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.why .num{font-size:28px;color:var(--green);font-weight:900}.why h3{font-size:16px;margin:9px 0 7px;text-transform:uppercase}.why p{font-size:13px;color:var(--muted);margin:0}
-.cta-band{padding:52px 0;background:linear-gradient(100deg,#0b2113,#0b120e 65%,#14291b);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cta-row{display:flex;align-items:center;justify-content:space-between;gap:24px}.cta-row h2{font-size:clamp(25px,4vw,38px);line-height:1.1;margin:0 0 8px;text-transform:uppercase}.cta-row p{margin:0;color:#b4c1b8}
-.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}.contact-info p{color:var(--muted)}.contact-item{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.08)}.contact-item small{display:block;color:var(--green);font-size:10px;letter-spacing:.16em;font-weight:800;text-transform:uppercase}.contact-item strong{font-size:17px}.contact-form{padding:26px;background:var(--panel);border:1px solid var(--line);border-radius:7px}.field{margin-bottom:15px}.field label{display:block;font-size:12px;color:#cbd5ce;font-weight:700;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;background:#050907;color:#f4f7f5;border:1px solid #293a30;border-radius:4px;padding:13px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green)}.field textarea{min-height:110px;resize:vertical}.contact-form .btn{width:100%;cursor:pointer}.form-note{font-size:11px;color:#89978e;margin:12px 0 0;text-align:center}
-footer{padding:32px 0;border-top:1px solid var(--line);background:#030504}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-logo{width:155px;max-width:40vw}.footer-row p{margin:0;color:#87938b;font-size:12px}.footer-tag{color:var(--green);letter-spacing:.12em;font-size:10px;text-transform:uppercase}
-@media(max-width:900px){.navlinks{gap:13px;font-size:11px}.navcta{display:none}.cards{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:680px){.wrap{width:min(100% - 30px,var(--max))}.nav{min-height:66px}.brand img{width:150px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#050907;border-bottom:1px solid var(--line);padding:18px 22px 22px;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:13px}.hero{min-height:610px}.hero:before{background:linear-gradient(90deg,rgba(3,8,5,.94),rgba(3,8,5,.72)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80') center/cover}.hero-content{padding:72px 0}.hero h1{font-size:47px}section{padding:66px 0}.about-grid,.earth-grid,.contact-grid{grid-template-columns:1fr;gap:28px}.about-visual{min-height:280px;order:2}.cards{grid-template-columns:1fr}.service-card img{height:220px}.earth-photo{height:290px;order:2}.ticks{grid-template-columns:1fr}.cta-row{align-items:flex-start;flex-direction:column}.why-grid{grid-template-columns:1fr 1fr}.footer-row{align-items:flex-start;flex-direction:column}.footer-logo{width:140px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-
-.brand-wordmark{display:flex;align-items:baseline;gap:9px;white-space:nowrap}.brand-main{font-size:29px;font-weight:900;letter-spacing:-1.5px;color:#e8edf0;text-shadow:0 2px 12px rgba(165,255,25,.18)}.brand-sub{font-size:11px;font-weight:900;letter-spacing:2.2px;color:var(--green)}.footer-wordmark{display:flex;flex-direction:column;line-height:1}.footer-wordmark strong{font-size:28px;letter-spacing:-1px;color:#e8edf0}.footer-wordmark span{font-size:10px;letter-spacing:2px;font-weight:900;color:var(--green)}
+:root{--bg:#080a0b;--panel:#111518;--panel2:#171d20;--green:#70f000;--green2:#a1ff38;--silver:#d7dde0;--muted:#aab3b7;--line:rgba(255,255,255,.12);--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:#f4f6f6;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+.topline{height:4px;background:linear-gradient(90deg,#343a3d,var(--green),#cbd1d4,#343a3d)}
+header{position:sticky;top:0;z-index:20;background:rgba(7,9,10,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand svg{width:205px;height:auto;display:block}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.navlinks a{color:#d6dcde;transition:.2s}
+.navlinks a:hover{color:var(--green)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--green);background:var(--green);color:#080b07;font-weight:800;padding:12px 19px;border-radius:4px;letter-spacing:.02em;transition:.2s;cursor:pointer}
+.nav-cta:hover,.btn:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 8px 28px #70f00030}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:4px;padding:9px 12px;font-size:22px}
+.hero{position:relative;overflow:hidden;min-height:650px;display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#28400d55 0,transparent 36%),linear-gradient(115deg,#080a0b 0%,#0c1113 62%,#11180d 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(120deg,transparent 0 62%,#70f0000b 62.2% 62.5%,transparent 62.7%),linear-gradient(0deg,transparent 49%,#ffffff08 50%,transparent 51%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:78px 0;position:relative}
+.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--green)}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-.045em;margin:20px 0}
+h1 span{color:var(--green);text-shadow:0 0 28px #70f00025}
+.hero p{font-size:17px;color:#c1c9cc;max-width:570px;margin:0 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:13px}
+.btn.secondary{background:transparent;color:#f3f5f5;border-color:#879196}
+.btn.secondary:hover{border-color:var(--green);color:var(--green);background:#70f0000d}
+.hero-note{display:flex;align-items:center;gap:12px;color:#aeb8bc;font-size:12px;margin-top:27px}
+.hero-note b{color:#fff}
+.visual{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center}
+.visual:before{content:"";position:absolute;width:340px;height:340px;border:1px solid #70f00055;border-radius:50%;box-shadow:0 0 65px #70f00016,inset 0 0 55px #70f0000b}
+.visual:after{content:"";position:absolute;width:420px;height:420px;border:1px dashed #ffffff20;border-radius:50%}
+.machine-art{position:relative;width:100%;max-width:530px;z-index:1;filter:drop-shadow(0 22px 22px #000)}
+.machine-art svg{width:100%;height:auto}
+.visual-tag{position:absolute;z-index:2;background:#111719;border:1px solid #70f00070;padding:10px 14px;border-radius:4px;color:#e8eeee;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 8px 30px #0008}
+.visual-tag.one{top:55px;right:0}.visual-tag.two{bottom:42px;left:0}
+.section{padding:86px 0}
+.section-head{max-width:720px;margin-bottom:38px}
+.kicker{color:var(--green);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.03em;margin:10px 0 14px}
+.section-head p{color:var(--muted);margin:0;font-size:16px}
+.services{background:#0c1012;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.service-card{background:linear-gradient(145deg,#171e21,#0e1214);border:1px solid #ffffff16;padding:27px;border-radius:7px;position:relative;overflow:hidden;min-height:235px;transition:.25s}
+.service-card:hover{border-color:#70f00088;transform:translateY(-4px)}
+.service-card:after{content:"";position:absolute;width:130px;height:130px;border:1px solid #70f00024;border-radius:50%;right:-40px;bottom:-55px}
+.iconbox{width:48px;height:48px;display:grid;place-items:center;background:#70f00016;border:1px solid #70f00065;border-radius:5px;color:var(--green);font-size:24px;margin-bottom:17px}
+.service-card h3{font-size:20px;margin:0 0 8px}
+.service-card p{color:#aeb8bc;margin:0;max-width:480px;font-size:14px}
+.service-card .smallline{display:block;width:35px;height:2px;background:var(--green);margin-top:20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.feature-panel{background:linear-gradient(140deg,#172017,#101517 65%);border:1px solid #70f00048;border-radius:8px;padding:30px;position:relative}
+.feature-panel h3{font-size:23px;margin:0 0 16px}
+.checks{display:grid;gap:13px;margin:20px 0 0;padding:0;list-style:none}
+.checks li{display:flex;gap:11px;color:#c7d0d2;font-size:14px}
+.checks li:before{content:"✓";color:var(--green);font-weight:900}
+.statement{font-size:21px;line-height:1.45;color:#e8eded;margin:0 0 18px}
+.statement strong{color:var(--green)}
+.muted{color:var(--muted)}
+.process{background:#0c1012;border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{padding:23px;border-top:2px solid var(--green);background:#121719}
+.step .num{font-size:12px;color:var(--green);font-weight:900;letter-spacing:.16em}
+.step h3{margin:10px 0 7px;font-size:18px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.contact{background:radial-gradient(ellipse at 80% 30%,#29410d42,transparent 38%),#080a0b}
+.contact-grid{display:grid;grid-template-columns:1fr .85fr;gap:50px;align-items:start}
+.contact-panel{border:1px solid #ffffff1c;background:#111719;padding:28px;border-radius:7px}
+.contact-row{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.contact-row:last-child{border:0}
+.contact-symbol{width:40px;height:40px;border:1px solid #70f00060;color:var(--green);display:grid;place-items:center;border-radius:4px;font-size:18px;flex:none}
+.contact-row small{display:block;color:#9eaaae;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+.contact-row strong{font-size:15px}
+.form label{display:block;color:#c5ced0;font-size:12px;font-weight:700;margin:14px 0 6px}
+.form input,.form textarea{width:100%;background:#080c0e;border:1px solid #ffffff26;color:white;padding:12px;border-radius:4px;outline:none}
+.form input:focus,.form textarea:focus{border-color:var(--green)}
+.form textarea{min-height:105px;resize:vertical}
+.form .btn{width:100%;margin-top:15px}
+.form-note{font-size:11px;color:#8f9a9e;margin:10px 0 0}
+footer{border-top:1px solid var(--line);background:#060809;padding:28px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.footer-brand svg{width:170px;height:auto}
+.footer-copy{font-size:11px;color:#899397;text-align:right}
+.footer-copy b{color:#cbd2d4}
+.faq{display:grid;gap:10px;max-width:850px}
+details{background:#111719;border:1px solid #ffffff18;border-radius:5px;padding:16px 18px}
+summary{cursor:pointer;font-weight:700;color:#edf1f2}
+details p{color:var(--muted);font-size:14px;margin:12px 0 0}
+.whatsapp-float{position:fixed;right:19px;bottom:19px;z-index:30;background:var(--green);color:#071006;border-radius:50px;padding:13px 17px;font-weight:900;box-shadow:0 8px 28px #0009;display:flex;align-items:center;gap:8px}
+.whatsapp-float:hover{background:var(--green2)}
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#090d0f;border-bottom:1px solid var(--line);padding:18px 22px 24px;flex-direction:column;align-items:stretch;gap:17px}
+ .navlinks.open{display:flex}.navlinks .nav-cta{text-align:center}.menu-btn{display:block}
+ .hero-grid{grid-template-columns:1fr;padding:65px 0 45px}.hero{min-height:0}.visual{min-height:330px}.visual:before{width:260px;height:260px}.visual:after{width:330px;height:330px}
+ .split,.contact-grid{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:600px){
+ .container{width:min(100% - 30px,var(--max))}.brand svg{width:175px}.nav{height:70px}.navlinks{top:70px}
+ .hero-grid{padding:55px 0 28px}.hero p{font-size:15px}.visual{min-height:270px}.visual-tag.one{top:10px}.visual-tag.two{bottom:8px}
+ .section{padding:62px 0}.cards,.steps{grid-template-columns:1fr}.service-card{min-height:0;padding:23px}
+ .footer-inner{align-items:flex-start;flex-direction:column}.footer-copy{text-align:left}
+ .whatsapp-float{right:12px;bottom:12px;padding:12px 14px}
+}
 </style>
 </head>
 <body>
 <div class="topline"></div>
-<header><div class="wrap nav">
-<a class="brand brand-wordmark" href="#home" aria-label="CGrün Technologies home"><span class="brand-main">CGrün</span><span class="brand-sub">TECHNOLOGIES</span></a>
-<button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#automotive">Automotive</a><a href="#earthmoving">Earthmoving</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
-<a class="navcta" href="https://wa.me/27613842455" target="_blank" rel="noopener">WhatsApp Us ↗</a>
-</div></header>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home" aria-label="CGrün Technologies home">
+   <svg viewBox="0 0 430 100" role="img" aria-label="CGrün Technologies logo">
+    <defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#9ca5a9"/><stop offset="1" stop-color="#eef1f2"/></linearGradient></defs>
+    <g transform="translate(5 8)" fill="none" stroke="url(#metal)" stroke-width="8">
+     <circle cx="42" cy="42" r="31" stroke-dasharray="8 5"/>
+     <path d="M56 19A29 29 0 1 0 56 65" stroke="#70f000" stroke-width="5"/>
+    </g>
+    <text x="92" y="55" fill="url(#metal)" font-size="43" font-weight="900" font-style="italic" letter-spacing="-2">CGrün</text>
+    <circle cx="263" cy="14" r="4.5" fill="#70f000"/><circle cx="280" cy="14" r="4.5" fill="#70f000"/>
+    <text x="96" y="82" fill="#70f000" font-size="19" font-weight="800" font-style="italic" letter-spacing="1.2">TECHNOLOGIES</text>
+   </svg>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="navlinks" id="navLinks" aria-label="Main navigation">
+   <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQs</a>
+   <a class="nav-cta" href="#contact">Contact us</a>
+  </nav>
+ </div>
+</header>
 <main>
-<section class="hero" id="home"><div class="wrap"><div class="hero-content"><div class="eyebrow">CGrün TECHNOLOGIES GROUP</div><h1>Technology<br>that <span>moves you.</span></h1><p>Smart technical solutions for automotive electronics and earthmoving equipment. From ECU and module repairs to advanced diagnostics, we help keep machines moving.</p><div class="hero-actions"><a class="btn" href="#contact">Request a Quote <span>↗</span></a><a class="btn secondary" href="#services">Explore Our Services</a></div><div class="hero-note">Automotive • ECU & Module Repairs • Diagnostics • Earthmoving</div></div></div></section>
-<section id="about"><div class="wrap about-grid"><div class="about-visual" role="img" aria-label="Technical engineering and electronics workshop"></div><div class="about-copy"><div class="eyebrow">Who we are</div><div class="section-head"><h2>Technology that <span class="green">moves you forward.</span></h2><p>CGrün Technologies brings together automotive electronic expertise, diagnostic capability and technical support for earthmoving equipment.</p></div><p>We focus on practical fault-finding and electronic solutions that help customers understand problems, make informed repair decisions and get their vehicles or equipment back to work.</p><div class="ticks"><div class="tick">Automotive electronics</div><div class="tick">ECU & module repairs</div><div class="tick">Diagnostic solutions</div><div class="tick">Earthmoving support</div></div></div></div></section>
-<section class="services" id="automotive"><div class="wrap"><div class="section-head"><div class="eyebrow">Automotive technology</div><h2>Precision for your <span class="green">vehicle electronics.</span></h2><p>Electronic systems are at the heart of modern vehicles. We provide focused diagnostic and repair services to help identify faults and guide the right solution.</p></div><div class="cards">
-<article class="service-card"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" alt="Vehicle engine bay and automotive service"><div class="card-body"><div class="card-index">01 / ELECTRONICS</div><h3>ECU & Module Repairs</h3><p>Fault assessment and repair support for engine control units and vehicle electronic modules, subject to inspection and component condition.</p><a href="#contact">Enquire about repairs ↗</a></div></article>
-<article class="service-card"><img loading="lazy" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" alt="Technician working with electronic equipment"><div class="card-body"><div class="card-index">02 / DIAGNOSTICS</div><h3>Vehicle Diagnostics</h3><p>Diagnostic fault-code reading, system checks and technical guidance to help narrow down the cause of vehicle problems.</p><a href="#contact">Book an enquiry ↗</a></div></article>
-<article class="service-card"><img loading="lazy" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80" alt="Vehicle maintenance in a workshop"><div class="card-body"><div class="card-index">03 / TECHNICAL SUPPORT</div><h3>Automotive Electronics</h3><p>Support with electronic control systems, wiring-related fault investigation and component-level troubleshooting.</p><a href="#contact">Talk to our team ↗</a></div></article>
-</div></div></section>
-<section class="earth" id="earthmoving"><div class="wrap earth-grid"><div class="earth-copy"><div class="eyebrow">Heavy equipment technology</div><div class="section-head"><h2>Powering the <span class="green">work behind the world.</span></h2><p>Earthmoving equipment depends on reliable electronic systems to perform in demanding environments.</p></div><p>CGrün aims to support the electronic and diagnostic needs of earthmoving machinery, helping operators and businesses investigate faults and reduce unnecessary downtime.</p><ul class="earth-list"><li>Earthmoving equipment diagnostics</li><li>Electronic control systems and modules</li><li>Fault investigation and technical support</li><li>Repair assessment and solution guidance</li></ul><a class="btn" href="#contact">Enquire about Earthmoving ↗</a></div><div class="earth-photo" role="img" aria-label="Heavy earthmoving machinery at a work site"></div></div></section>
-<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>One group. <span class="green">Multiple solutions.</span></h2><p>Our focus is on technical services that connect electronics, diagnostics and real-world equipment needs.</p></div><div class="cards">
-<article class="service-card"><div class="card-body"><div class="card-index">SERVICE 01</div><h3>ECU & Control Modules</h3><p>Electronic control unit and module fault assessment, repair enquiries and technical support.</p></div></article>
-<article class="service-card"><div class="card-body"><div class="card-index">SERVICE 02</div><h3>Diagnostics & Fault Finding</h3><p>Structured diagnostic checks and fault-code interpretation for automotive and equipment systems.</p></div></article>
-<article class="service-card"><div class="card-body"><div class="card-index">SERVICE 03</div><h3>Earthmoving Electronics</h3><p>Diagnostic and electronic support for heavy machinery and earthmoving applications.</p></div></article>
-</div></div></section>
-<section class="services" id="why"><div class="wrap"><div class="section-head"><div class="eyebrow">The CGrün difference</div><h2>Why choose <span class="green">CGrün?</span></h2><p>A clear, technical approach with a focus on practical solutions and professional service.</p></div><div class="why-grid"><div class="why"><div class="num">01</div><h3>Technical focus</h3><p>Specialised attention to electronic systems and diagnostics.</p></div><div class="why"><div class="num">02</div><h3>Two key industries</h3><p>Automotive and earthmoving support under one group.</p></div><div class="why"><div class="num">03</div><h3>Clear communication</h3><p>Understand the fault, the assessment and the next step.</p></div><div class="why"><div class="num">04</div><h3>Solution driven</h3><p>Practical technical thinking focused on getting equipment working.</p></div></div></div></section>
-<div class="cta-band"><div class="wrap cta-row"><div><h2>Have a technical challenge?</h2><p>Tell us what you need help with. Let's find the way forward.</p></div><a class="btn" href="https://wa.me/27613842455" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></div>
-<section id="contact"><div class="wrap contact-grid"><div class="contact-info"><div class="eyebrow">Get in touch</div><div class="section-head"><h2>Let's get <span class="green">moving.</span></h2><p>Contact CGrün Technologies for an enquiry or quotation. Share a few details and we'll open a WhatsApp message for you to send.</p></div><div class="contact-item"><small>WhatsApp / Business enquiries</small><strong>+27 61 384 2455</strong></div><div class="contact-item"><small>Company</small><strong>CGrün Technologies</strong></div><div class="contact-item"><small>Tagline</small><strong class="green">Driving Technology Forward.</strong></div></div>
-<form class="contact-form" id="quoteForm"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required></div><div class="field"><label for="service">What do you need help with?</label><select id="service" name="service"><option>Automotive diagnostics</option><option>ECU or module repair</option><option>Earthmoving equipment</option><option>Automotive electronics</option><option>Other enquiry</option></select></div><div class="field"><label for="details">Tell us a little more</label><textarea id="details" name="details" placeholder="Vehicle or machine details, symptoms, fault codes, or the service you need..."></textarea></div><button class="btn" type="submit">Send enquiry on WhatsApp ↗</button><p class="form-note">Your message is prepared in WhatsApp. You choose when to send it.</p></form></div></section>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Automotive · Heavy equipment · Technology</div>
+   <h1>Smart diagnostics.<br><span>Stronger machines.</span></h1>
+   <p>CGrün Technologies brings together automotive diagnostics, ECU and vehicle electronics, programming, and support for earthmoving machinery and heavy equipment.</p>
+   <div class="actions">
+    <a class="btn" href="#services">Explore our services <span>↗</span></a>
+    <a class="btn secondary" href="https://wa.me/27613842455?text=Hello%20CGr%C3%BCn%20Technologies%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp us</a>
+   </div>
+   <div class="hero-note"><span style="color:var(--green);font-size:19px">◆</span><span><b>One technology partner.</b> Automotive and heavy equipment solutions.</span></div>
+  </div>
+  <div class="visual" aria-label="Illustration representing automotive and earthmoving machinery">
+   <div class="visual-tag one">Vehicle electronics</div>
+   <div class="visual-tag two">Heavy equipment</div>
+   <div class="machine-art">
+    <svg viewBox="0 0 620 440" role="img" aria-label="Stylised car and excavator illustration">
+     <defs>
+      <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4f7f8"/><stop offset=".38" stop-color="#899397"/><stop offset=".7" stop-color="#30393d"/><stop offset="1" stop-color="#aab3b7"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#253b42"/><stop offset="1" stop-color="#080d10"/></linearGradient>
+     </defs>
+     <g opacity=".96" transform="translate(12 185)">
+      <path d="M28 112L55 66Q67 45 100 39L174 24Q204 18 229 43L270 85L315 94Q337 99 340 122L337 151H20L17 130Q17 116 28 112Z" fill="url(#steel)" stroke="#d9e0e2" stroke-width="3"/>
+      <path d="M99 44L174 31Q201 26 221 48L251 81H73L91 52Z" fill="url(#glass)" stroke="#70f000" stroke-width="3"/>
+      <path d="M20 119H338" stroke="#70f000" stroke-width="5"/>
+      <path d="M36 104L70 103M292 105L326 110" stroke="#f7f7f7" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="88" cy="151" r="29" fill="#080b0d" stroke="#aab4b8" stroke-width="8"/><circle cx="88" cy="151" r="11" fill="#70f000"/>
+      <circle cx="278" cy="151" r="29" fill="#080b0d" stroke="#aab4b8" stroke-width="8"/><circle cx="278" cy="151" r="11" fill="#70f000"/>
+     </g>
+     <g transform="translate(325 15)" stroke-linejoin="round">
+      <path d="M90 270L124 219L174 205L218 229L247 279L220 310H78Z" fill="#20292c" stroke="#aab4b8" stroke-width="5"/>
+      <path d="M114 214L132 145L197 145L222 218Z" fill="url(#glass)" stroke="#70f000" stroke-width="5"/>
+      <path d="M133 143L139 96L179 77L202 145" fill="none" stroke="#e1e5e6" stroke-width="13"/>
+      <path d="M179 79L238 24L270 43L217 120" fill="none" stroke="#70f000" stroke-width="20"/>
+      <path d="M239 25L279 7L293 28L270 48" fill="#aab3b7" stroke="#e1e5e6" stroke-width="5"/>
+      <path d="M78 279H230" stroke="#70f000" stroke-width="7"/>
+      <path d="M83 310Q145 286 218 310L244 335Q235 361 204 363H83Q52 356 57 331Z" fill="#171e20" stroke="#899397" stroke-width="5"/>
+      <circle cx="102" cy="336" r="17" fill="#080b0d" stroke="#70f000" stroke-width="5"/><circle cx="198" cy="336" r="17" fill="#080b0d" stroke="#70f000" stroke-width="5"/>
+      <path d="M103 269L70 290L44 282L55 260L89 248" fill="none" stroke="#c4cccf" stroke-width="10"/>
+     </g>
+     <path d="M20 408H595" stroke="#70f000" stroke-width="2" opacity=".65"/>
+     <path d="M70 420H540" stroke="#fff" stroke-width="1" opacity=".18"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section services" id="services">
+ <div class="container">
+  <div class="section-head"><div class="kicker">What we do</div><h2>Technology for the machines<br>that keep you moving.</h2><p>From passenger vehicles to demanding earthmoving equipment, our focus is on electronic systems, diagnostics and practical technical solutions.</p></div>
+  <div class="cards">
+   <article class="service-card"><div class="iconbox">⌁</div><h3>Automotive Diagnostics</h3><p>Diagnostic fault-code investigation and system checks to help identify issues across vehicle electronic systems.</p><span class="smallline"></span></article>
+   <article class="service-card"><div class="iconbox">⚙</div><h3>ECU & Module Repairs</h3><p>Electronic control unit and vehicle module fault-finding, assessment and repair support.</p><span class="smallline"></span></article>
+   <article class="service-card"><div class="iconbox">⌘</div><h3>Vehicle Electronics & Programming</h3><p>Vehicle electronic systems, module-related programming and configuration support, where applicable.</p><span class="smallline"></span></article>
+   <article class="service-card"><div class="iconbox">▰</div><h3>Earthmoving & Heavy Equipment</h3><p>Diagnostic and electronic-system support for earthmoving machinery and heavy equipment.</p><span class="smallline"></span></article>
+  </div>
+ </div>
+</section>
+<section class="section" id="about">
+ <div class="container split">
+  <div>
+   <div class="kicker">About CGrün Technologies</div>
+   <h2>Built around practical technology and problem-solving.</h2>
+   <p class="muted">CGrün Technologies is focused on helping customers understand and address electronic and diagnostic problems in vehicles and heavy machinery. We bring automotive electrical knowledge together with a technology-driven approach.</p>
+   <p class="muted">Whether the job involves a vehicle control module or an electronic system on earthmoving equipment, the aim is the same: clear fault-finding, informed decisions and dependable support.</p>
+   <a class="btn" href="#contact">Talk to our team <span>↗</span></a>
+  </div>
+  <div class="feature-panel">
+   <div class="kicker">Our focus</div><h3>Two industries. One technical mindset.</h3>
+   <p class="muted">We connect the worlds of automotive electronics and heavy equipment technology.</p>
+   <ul class="checks"><li>Automotive electrical diagnostics</li><li>ECU and electronic module support</li><li>Vehicle programming and electronics</li><li>Earthmoving machinery and heavy equipment</li><li>Clear communication about diagnostic findings</li></ul>
+  </div>
+ </div>
+</section>
+<section class="section process">
+ <div class="container">
+  <div class="section-head"><div class="kicker">How we work</div><h2>A clear route from fault to next step.</h2><p>Every enquiry starts with understanding the machine, the symptoms and the system involved.</p></div>
+  <div class="steps">
+   <div class="step"><div class="num">01 / UNDERSTAND</div><h3>Tell us what's happening</h3><p>Share the vehicle or machine details, symptoms and any warning lights or fault codes.</p></div>
+   <div class="step"><div class="num">02 / INVESTIGATE</div><h3>Assess the problem</h3><p>We discuss the relevant diagnostic or electronic-system checks for the issue.</p></div>
+   <div class="step"><div class="num">03 / ADVISE</div><h3>Plan the next step</h3><p>We explain the findings and the available way forward before work is agreed.</p></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="faq">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Common questions</div><h2>Frequently asked questions.</h2></div>
+  <div class="faq">
+   <details><summary>Do you work on both cars and heavy machinery?</summary><p>Yes. CGrün Technologies covers automotive diagnostics and electronics as well as earthmoving machinery and heavy equipment support.</p></details>
+   <details><summary>Can you help with ECU and module problems?</summary><p>ECU and electronic module diagnostics, assessment and repair support are part of our service focus. The exact work depends on the unit and the fault.</p></details>
+   <details><summary>What information should I send with an enquiry?</summary><p>Please include the make, model, year and engine or machine type, a description of the symptoms, and any diagnostic fault codes you have.</p></details>
+   <details><summary>Can I contact you on WhatsApp?</summary><p>Yes. Use the WhatsApp contact link on this website to send an enquiry directly to CGrün Technologies.</p></details>
+  </div>
+ </div>
+</section>
+<section class="section contact" id="contact">
+ <div class="container contact-grid">
+  <div>
+   <div class="kicker">Get in touch</div><h2>Let's get to the bottom of the problem.</h2>
+   <p class="muted">Contact CGrün Technologies with your automotive or heavy equipment enquiry. Send through the details and we'll take it from there.</p>
+   <div class="contact-panel">
+    <div class="contact-row"><div class="contact-symbol">☏</div><div><small>Business WhatsApp</small><strong>+27 61 384 2455</strong></div></div>
+    <div class="contact-row"><div class="contact-symbol">⌖</div><div><small>Service focus</small><strong>Automotive & Earthmoving Equipment</strong></div></div>
+    <div class="contact-row"><div class="contact-symbol">◈</div><div><small>Business</small><strong>CGrün Technologies</strong></div></div>
+   </div>
+  </div>
+  <div class="contact-panel">
+   <h3 style="margin:0 0 5px">Send an enquiry</h3><p class="muted" style="font-size:13px;margin:0">Complete the details below. Your message will open in WhatsApp for you to send.</p>
+   <form class="form" id="enquiryForm">
+    <label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
+    <label for="machine">Vehicle or machine</label><input id="machine" name="machine" placeholder="e.g. Toyota Hilux / excavator" required>
+    <label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Describe the problem or service you need..." required></textarea>
+    <button class="btn" type="submit">Continue to WhatsApp <span>↗</span></button>
+    <p class="form-note">Your message is not stored on this website. WhatsApp opens so you can review and send it.</p>
+   </form>
+  </div>
+ </div>
+</section>
 </main>
-<footer><div class="wrap footer-row"><div class="footer-wordmark"><strong>CGrün</strong><span>TECHNOLOGIES</span></div><div><div class="footer-tag">Driving Technology Forward.</div><p>© <span id="year"></span> CGrün Technologies. All rights reserved.</p></div></div></footer>
+<footer>
+ <div class="container footer-inner">
+  <a class="footer-brand" href="#home" aria-label="CGrün Technologies home">
+   <svg viewBox="0 0 430 100" role="img" aria-label="CGrün Technologies">
+    <defs><linearGradient id="metal2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#9ca5a9"/><stop offset="1" stop-color="#eef1f2"/></linearGradient></defs>
+    <g transform="translate(5 8)" fill="none" stroke="url(#metal2)" stroke-width="8"><circle cx="42" cy="42" r="31" stroke-dasharray="8 5"/><path d="M56 19A29 29 0 1 0 56 65" stroke="#70f000" stroke-width="5"/></g>
+    <text x="92" y="55" fill="url(#metal2)" font-size="43" font-weight="900" font-style="italic" letter-spacing="-2">CGrün</text><circle cx="263" cy="14" r="4.5" fill="#70f000"/><circle cx="280" cy="14" r="4.5" fill="#70f000"/><text x="96" y="82" fill="#70f000" font-size="19" font-weight="800" font-style="italic" letter-spacing="1.2">TECHNOLOGIES</text>
+   </svg>
+  </a>
+  <div class="footer-copy"><b>CGrün Technologies</b><br>Automotive · Heavy Equipment · Technology<br>© <span id="year"></span> CGrün Technologies. All rights reserved.</div>
+ </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/27613842455?text=Hello%20CGr%C3%BCn%20Technologies%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with CGrün Technologies on WhatsApp">☏ WhatsApp</a>
 <script>
-const menuBtn=document.getElementById('menuBtn');const navLinks=document.getElementById('navLinks');menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰'});navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('quoteForm').addEventListener('submit',function(e){e.preventDefault();const name=document.getElementById('name').value.trim();const service=document.getElementById('service').value;const details=document.getElementById('details').value.trim();const message=`Hello CGrün Technologies. My name is ${name}.\nEnquiry: ${service}.\nDetails: ${details||'Please contact me to discuss.'}`;window.open('https://wa.me/27613842455?text='+encodeURIComponent(message),'_blank','noopener');});
+(function(){
+ const menuBtn=document.getElementById('menuBtn');
+ const navLinks=document.getElementById('navLinks');
+ menuBtn.addEventListener('click',function(){
+  const open=navLinks.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded',String(open));
+  menuBtn.textContent=open?'×':'☰';
+ });
+ navLinks.querySelectorAll('a').forEach(function(link){
+  link.addEventListener('click',function(){
+   navLinks.classList.remove('open');
+   menuBtn.setAttribute('aria-expanded','false');
+   menuBtn.textContent='☰';
+  });
+ });
+ document.getElementById('year').textContent=new Date().getFullYear();
+ document.getElementById('enquiryForm').addEventListener('submit',function(event){
+  event.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  const machine=document.getElementById('machine').value.trim();
+  const message=document.getElementById('message').value.trim();
+  if(!name||!machine||!message){return;}
+  const body='Hello CGrün Technologies. My name is '+name+'.%0A%0AVehicle / machine: '+machine+'%0A%0AMessage: '+message;
+  window.open('https://wa.me/27613842455?text='+encodeURIComponent('Hello CGrün Technologies. My name is '+name+'.\n\nVehicle / machine: '+machine+'\n\nMessage: '+message),'_blank','noopener');
+ });
+})();
 </script>
-</body></html>
+</body>
+</html>
