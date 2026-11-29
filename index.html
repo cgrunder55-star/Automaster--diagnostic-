@@ -16,15 +16,15 @@ button,input,textarea{font:inherit}
 .container{width:min(var(--max),calc(100% - 40px));margin:auto}
 .topline{height:4px;background:linear-gradient(90deg,#343a3d,var(--green),#cbd1d4,#343a3d)}
 header{position:sticky;top:0;z-index:20;background:rgba(7,9,10,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:11px;min-width:0}
-.brand svg{width:205px;height:auto;display:block}
+.nav{height:auto;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:7px;padding:9px 0 0}
+.brand{display:flex;align-items:center;justify-content:center;width:100%;min-width:0}
+.brand-logo{display:block;width:100%;max-width:1120px;height:auto;overflow:visible}
 .navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 .navlinks a{color:#d6dcde;transition:.2s}
 .navlinks a:hover{color:var(--green)}
 .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--green);background:var(--green);color:#080b07;font-weight:800;padding:12px 19px;border-radius:4px;letter-spacing:.02em;transition:.2s;cursor:pointer}
 .nav-cta:hover,.btn:hover{background:var(--green2);transform:translateY(-2px);box-shadow:0 8px 28px #70f00030}
-.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:4px;padding:9px 12px;font-size:22px}
+.menu-btn{display:none;align-self:flex-end;background:#090d0f;border:1px solid var(--line);color:white;border-radius:4px;padding:7px 12px;margin:0 0 8px;font-size:22px}
 .hero{position:relative;overflow:hidden;min-height:650px;display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#28400d55 0,transparent 36%),linear-gradient(115deg,#080a0b 0%,#0c1113 62%,#11180d 100%)}
 .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(120deg,transparent 0 62%,#70f0000b 62.2% 62.5%,transparent 62.7%),linear-gradient(0deg,transparent 49%,#ffffff08 50%,transparent 51%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:78px 0;position:relative}
@@ -90,7 +90,7 @@ h2{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.03em;margin:
 .form-note{font-size:11px;color:#8f9a9e;margin:10px 0 0}
 footer{border-top:1px solid var(--line);background:#060809;padding:28px 0}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.footer-brand svg{width:170px;height:auto}
+.footer-logo{display:block;width:230px;max-width:100%;height:auto}
 .footer-copy{font-size:11px;color:#899397;text-align:right}
 .footer-copy b{color:#cbd2d4}
 .faq{display:grid;gap:10px;max-width:850px}
@@ -100,13 +100,13 @@ details p{color:var(--muted);font-size:14px;margin:12px 0 0}
 .whatsapp-float{position:fixed;right:19px;bottom:19px;z-index:30;background:var(--green);color:#071006;border-radius:50px;padding:13px 17px;font-weight:900;box-shadow:0 8px 28px #0009;display:flex;align-items:center;gap:8px}
 .whatsapp-float:hover{background:var(--green2)}
 @media(max-width:850px){
- .navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:#090d0f;border-bottom:1px solid var(--line);padding:18px 22px 24px;flex-direction:column;align-items:stretch;gap:17px}
+ .navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:#090d0f;border-bottom:1px solid var(--line);padding:18px 22px 24px;flex-direction:column;align-items:stretch;gap:17px}
  .navlinks.open{display:flex}.navlinks .nav-cta{text-align:center}.menu-btn{display:block}
  .hero-grid{grid-template-columns:1fr;padding:65px 0 45px}.hero{min-height:0}.visual{min-height:330px}.visual:before{width:260px;height:260px}.visual:after{width:330px;height:330px}
  .split,.contact-grid{grid-template-columns:1fr;gap:30px}
 }
 @media(max-width:600px){
- .container{width:min(100% - 30px,var(--max))}.brand svg{width:175px}.nav{height:70px}.navlinks{top:70px}
+ .container{width:min(100% - 30px,var(--max))}.nav{gap:5px;padding-top:7px}.brand-logo{width:100%}.navlinks{top:100%}
  .hero-grid{padding:55px 0 28px}.hero p{font-size:15px}.visual{min-height:270px}.visual-tag.one{top:10px}.visual-tag.two{bottom:8px}
  .section{padding:62px 0}.cards,.steps{grid-template-columns:1fr}.service-card{min-height:0;padding:23px}
  .footer-inner{align-items:flex-start;flex-direction:column}.footer-copy{text-align:left}
@@ -119,15 +119,22 @@ details p{color:var(--muted);font-size:14px;margin:12px 0 0}
 <header>
  <div class="container nav">
   <a class="brand" href="#home" aria-label="CGrün Technologies home">
-   <svg viewBox="0 0 430 100" role="img" aria-label="CGrün Technologies logo">
-    <defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#9ca5a9"/><stop offset="1" stop-color="#eef1f2"/></linearGradient></defs>
-    <g transform="translate(5 8)" fill="none" stroke="url(#metal)" stroke-width="8">
-     <circle cx="42" cy="42" r="31" stroke-dasharray="8 5"/>
-     <path d="M56 19A29 29 0 1 0 56 65" stroke="#70f000" stroke-width="5"/>
+   <svg class="brand-logo" viewBox="0 0 1120 230" role="img" aria-label="CGrün Technologies logo" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+     <linearGradient id="cgMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".42" stop-color="#aeb8bd"/><stop offset=".68" stop-color="#566166"/><stop offset="1" stop-color="#eef2f3"/></linearGradient>
+     <linearGradient id="cgGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7ff55"/><stop offset="1" stop-color="#57d900"/></linearGradient>
+     <filter id="cgGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <g transform="translate(22 24)" fill="none" stroke-linejoin="round">
+     <circle cx="91" cy="86" r="67" stroke="url(#cgMetal)" stroke-width="17" stroke-dasharray="16 7"/>
+     <path d="M124 39A58 58 0 1 0 128 131" stroke="url(#cgGreen)" stroke-width="13" stroke-linecap="round" filter="url(#cgGlow)"/>
+     <path d="M50 77L72 53L106 53L127 77" stroke="#f2f5f6" stroke-width="7" stroke-linecap="round"/>
+     <path d="M47 80H132" stroke="#70f000" stroke-width="5"/>
+     <path d="M57 140L125 140" stroke="#70f000" stroke-width="5" opacity=".9"/>
     </g>
-    <text x="92" y="55" fill="url(#metal)" font-size="43" font-weight="900" font-style="italic" letter-spacing="-2">CGrün</text>
-    <circle cx="263" cy="14" r="4.5" fill="#70f000"/><circle cx="280" cy="14" r="4.5" fill="#70f000"/>
-    <text x="96" y="82" fill="#70f000" font-size="19" font-weight="800" font-style="italic" letter-spacing="1.2">TECHNOLOGIES</text>
+    <text x="205" y="122" fill="url(#cgMetal)" font-family="Arial,Helvetica,sans-serif" font-size="126" font-weight="900" font-style="italic" letter-spacing="-7">CGrün</text>
+    <path d="M211 145H1000" stroke="#70f000" stroke-width="4" opacity=".9"/>
+    <text x="220" y="207" fill="url(#cgGreen)" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="900" font-style="italic" letter-spacing="9">TECHNOLOGIES</text>
    </svg>
   </a>
   <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -260,10 +267,11 @@ details p{color:var(--muted);font-size:14px;margin:12px 0 0}
 <footer>
  <div class="container footer-inner">
   <a class="footer-brand" href="#home" aria-label="CGrün Technologies home">
-   <svg viewBox="0 0 430 100" role="img" aria-label="CGrün Technologies">
-    <defs><linearGradient id="metal2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#9ca5a9"/><stop offset="1" stop-color="#eef1f2"/></linearGradient></defs>
-    <g transform="translate(5 8)" fill="none" stroke="url(#metal2)" stroke-width="8"><circle cx="42" cy="42" r="31" stroke-dasharray="8 5"/><path d="M56 19A29 29 0 1 0 56 65" stroke="#70f000" stroke-width="5"/></g>
-    <text x="92" y="55" fill="url(#metal2)" font-size="43" font-weight="900" font-style="italic" letter-spacing="-2">CGrün</text><circle cx="263" cy="14" r="4.5" fill="#70f000"/><circle cx="280" cy="14" r="4.5" fill="#70f000"/><text x="96" y="82" fill="#70f000" font-size="19" font-weight="800" font-style="italic" letter-spacing="1.2">TECHNOLOGIES</text>
+   <svg class="footer-logo" viewBox="0 0 600 130" role="img" aria-label="CGrün Technologies logo" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="ftMetal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#899397"/><stop offset="1" stop-color="#e4e9ea"/></linearGradient></defs>
+    <circle cx="48" cy="49" r="35" fill="none" stroke="url(#ftMetal)" stroke-width="9" stroke-dasharray="9 4"/><path d="M65 25A31 31 0 1 0 68 73" fill="none" stroke="#70f000" stroke-width="7" stroke-linecap="round"/>
+    <text x="100" y="67" fill="url(#ftMetal)" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="900" font-style="italic">CGrün</text>
+    <text x="105" y="112" fill="#70f000" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="900" letter-spacing="4">TECHNOLOGIES</text>
    </svg>
   </a>
   <div class="footer-copy"><b>CGrün Technologies</b><br>Automotive · Heavy Equipment · Technology<br>© <span id="year"></span> CGrün Technologies. All rights reserved.</div>
